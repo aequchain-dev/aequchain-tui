@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Bun
+*.tsbuildinfo
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temp
+/tmp

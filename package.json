@@ -1,0 +1,34 @@
+{
+  "name": "aequchain-tui",
+  "version": "1.0.0",
+  "description": "Terminal User Interface for the aequchain Universal Equidistributed Blockchain ephemeral testnet",
+  "type": "module",
+  "module": "src/index.tsx",
+  "main": "src/index.tsx",
+  "bin": {
+    "aequchain-tui": "bin/aequchain-tui.tsx"
+  },
+  "scripts": {
+    "start": "bun run bin/aequchain-tui.tsx",
+    "start:dark": "AEQUCHAIN_THEME=dark bun run bin/aequchain-tui.tsx",
+    "start:sim": "AEQUCHAIN_SIMULATE=1 bun run bin/aequchain-tui.tsx",
+    "start:sim:dark": "AEQUCHAIN_SIMULATE=1 AEQUCHAIN_THEME=dark bun run bin/aequchain-tui.tsx",
+    "dev": "bun --watch bin/aequchain-tui.tsx",
+    "typecheck": "tsc --noEmit",
+    "snapshot": "bun run scripts/snapshot.tsx",
+    "snapshot:all": "for s in dashboard identity networks businesses pledges node consensus console; do echo \"=== $s ===\"; SCREEN=$s bun run scripts/snapshot.tsx; done"
+  },
+  "dependencies": {
+    "@opentui/react": "^0.4.1",
+    "react": "19.2.2",
+    "react-dom": "19.2.2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.10",
+    "@types/react": "^18.3.5",
+    "typescript": "^5.6.2"
+  },
+  "trustedDependencies": [
+    "@opentui/core"
+  ]
+}
