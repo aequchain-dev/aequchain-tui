@@ -406,7 +406,7 @@ Install Bun: `curl -fsSL https://bun.sh/install | bash`
 
 ## License
 
-MIT. See the [aequchain project](https://github.com/aequchain-dev/aequchain) for full attribution.
+MIT. See the [aequchain project](https://github.com/aequchain) for full attribution.
 
 ---
 
